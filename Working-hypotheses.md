@@ -1,14 +1,12 @@
-## Hypothesis
+## Assumptions
 
 * Transformation is not as risky as government agencies may perceive it to be.
 
-* Transformation doesn’t have an end point—you work on it continually.
+* Transformation doesn’t have an end point; you work on it continually. The process varies, but nobody is starting at zero.
 
 * Changing culture to be more open and agile makes government services more user-centered and builds trust.
 
-* There’s not one way to do this work.
-
-* The process varies, but nobody is starting at zero.
+* There’s not one *right* way to do this work.
 
 ## Barriers
 
