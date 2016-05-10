@@ -15,3 +15,11 @@
 * Fear of more work
 * Fear of failure, doing the wrong thing, or not knowing enough
 
+## Potential outputs
+
+* Teams need practical advice with specific takeaways, and a clear picture of organizational change since this is a big, messy problem.
+
+* Teams need examples and a practical framework for making a plan.
+
+* Teams need some access to a community of practice to ask questions and share what they’ve learned.
+
