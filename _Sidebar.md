@@ -10,3 +10,5 @@
 * [Methods and timeline](https://github.com/18F/transformation-research/wiki/Research-plan#methods-and-timeline)
 * [Interview discussion guide](https://github.com/18F/transformation-research/wiki/Research-plan#interview-discussion-guide)
 * [Interview recruitment](https://github.com/18F/transformation-research/wiki/Research-plan#interview-recruitment)
+
+[Resources and references](https://github.com/18F/transformation-research/wiki/Resources-and-references)
