@@ -14,7 +14,9 @@
 
 * People / relationships / communication
 
-* Conflicting priorities
+* Conflicting priorities (e.g., not a clear direction, internal pressure to take action without planning first)
+
+* Cultural barriers to user-centered design (e.g., solutioneering, unclear audience, unclear user needs)
 
 * Budget
 
@@ -23,6 +25,8 @@
 * Fear of more work
 
 * Fear of failure, doing the wrong thing, or not knowing enough
+
+* Technology can’t solve everything (i.e., need to look at the process and deeper issues)
 
 ## Potential outputs
 
