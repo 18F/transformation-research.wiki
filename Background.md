@@ -18,6 +18,6 @@ There is also no singular definition of what “digital transformation” means 
 * What are the biggest obstacles to this work? How can we help people get past those obstacles?
 * Can we make a resource to help other agencies? What would be most valuable resource (guide, training, website)?
 
-##Intended users/audience
+##Intended users
 
 Every government or government agency attempting to become digital, or more digital (and more specifically, the staff members doing the actual groundwork within their agencies towards this goal). 
