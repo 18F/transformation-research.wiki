@@ -4,9 +4,9 @@
 
 ### Checklist
 
--[ ] Consent form
--[ ] Stickies/notepad/laptop
--[ ] Recording device
+* Consent form
+* Stickies/notepad/laptop
+* Recording device
 
 ### Opening
 
