@@ -2,7 +2,24 @@
 
 ## Interview discussion guide
 
+### Checklist
+
+-[ ] Consent form
+-[ ] Stickies/notepad/laptop
+-[ ] Recording device
+
 ### Opening
+
+Hello! Thanks for agreeing to talk with us — I really appreciate it. My name is {X}, and I’m joined by my colleague {X}. Before we begin, I’d like to give you an overview of what we’ll cover in the interview.
+As you probably already know, I work for 18F, which is part of the General Services Administration and the new Technology Transformation Service. At 18F, our goal is to build beautiful, useful digital services for the public, and we often publish best practices as we work toward that goal.
+
+Right now, we’re researching what digital transformation means for government, and we’re planning to share our research with other agencies and the public. So we’ll talk about your role, the work you’ve been doing, and what you’ve learned along the way. Your stories will help us understand what might be useful for other people doing this kind of work.
+
+Your participation is totally voluntary, and you’re free to leave at any time. With your permission, we’re going to record this session and take written notes. We will only use the information you share with us for research and analysis, and we’ll make sure not to include your name in our notes or recordings.
+
+We recently emailed you a consent form — did you receive it? Do you have any questions about it? Please sign the form and return it to us by the end of the day.
+
+The interview should take about {45 minutes}. If you need a break or have questions at any point in the process, let me know. Do you have any questions before we get started?
 
 ### Sample questions
 
@@ -31,5 +48,9 @@
 * How did you share transformation stories with a wider audience?
 
 ### Closing
+
+Thanks for taking the time to talk with us. We really appreciate it. Do you have any questions? Or are there any topics we covered that you’d like to discuss in more detail?
+
+Excellent! Have a great day.
 
 ## Interview recruitment
