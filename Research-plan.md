@@ -15,7 +15,7 @@ As you probably already know, I work for 18F, which is part of the General Servi
 
 Right now, we’re researching what digital transformation means for government, and we’re planning to share our research with other agencies and the public. So we’ll talk about your role, the work you’ve been doing, and what you’ve learned along the way. Your stories will help us understand what might be useful for other people doing this kind of work.
 
-Your participation is totally voluntary, and you’re free to leave at any time. With your permission, we’re going to record this session and take written notes. We will only use the information you share with us for research and analysis, and we’ll make sure not to include your name in our notes or recordings.
+Your participation is totally voluntary, and you’re free to leave at any time. With your permission, we’re going to record this session and take written notes. We will only use the information you share with us for research and analysis, and we’ll make sure not to include your name in our notes or recordings. We take your confidentiality seriously, so if you have any particular concerns about the information you share, please let us know.
 
 We recently emailed you a consent form — did you receive it? Do you have any questions about it? Please sign the form and return it to us by the end of the day.
 
