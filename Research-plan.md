@@ -10,7 +10,7 @@
 2) One-on-one interviews with staff at different agencies
 * Ping 18F colleagues to add relevant contacts we should consider talking to [here](https://docs.google.com/spreadsheets/d/1z52k0w_UOFqv-xSQm_KFnU1Wszg8lCZTZY-MTmUdONQ/edit?pli=1#gid=0)
 
-####Methods for future sprints TBA based on findings of Sprint 1
+_Methods for future sprints TBA based on findings of Sprint 1_
 
 ## Interview discussion guide
 
