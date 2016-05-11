@@ -1,5 +1,17 @@
 ## Methods and timeline
 
+####For Sprint 1 (first two weeks):  
+
+1) Look up existing writing on the topic of digital transformation in government
+* Ask 18F colleagues to add relevant links [here](https://docs.google.com/spreadsheets/d/1VW0_D91K9CIxkFjdP98VROS4TtcFpscIKnyAPn41_mY/edit?pli=1#gid=0)
+
+
+
+2) One-on-one interviews with staff at different agencies
+* Ping 18F colleagues to add relevant contacts we should consider talking to [here](https://docs.google.com/spreadsheets/d/1z52k0w_UOFqv-xSQm_KFnU1Wszg8lCZTZY-MTmUdONQ/edit?pli=1#gid=0)
+
+####Methods for future sprints TBA based on findings of Sprint 1
+
 ## Interview discussion guide
 
 ### Checklist
@@ -54,3 +66,5 @@ Thanks for taking the time to talk with us. We really appreciate it. Do you have
 Excellent! Have a great day.
 
 ## Interview recruitment
+
+TBA
