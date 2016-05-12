@@ -1,6 +1,6 @@
 This wiki is home to the findings, methods, planning, and timeline documents for the "Best Practices in Government Digital Transformation" project.
 
-## Background
+## Project goals
 
 Current efforts at digital transformation—moving government agencies and offices into the digital era, using modern tools and methodologies, and taking a "digital first" approach to providing public services—are taking place all over the country at every level of government.
 
