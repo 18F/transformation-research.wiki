@@ -2,8 +2,8 @@
 
 * [[Background|home]]
 * [[Problem statement|Problem-statement]]
-* [[Framing questions|Problem-statement#framing-questions]]
-* [[Intended users|Problem-statement#intended-users]]
+  * [[Framing questions|Problem-statement#framing-questions]]
+  * [[Intended users|Problem-statement#intended-users]]
 
 ## Process
 
