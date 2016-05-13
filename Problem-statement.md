@@ -7,6 +7,7 @@ There is also no singular definition of what “digital transformation” means 
 ## Framing questions
 
 * What does it mean to be digital first in government?
+* Is there one transformation process or many?
 * What are the biggest obstacles to this work? How can we help people get past those obstacles?
 * Can we make a resource to help other agencies? What would be most valuable resource (guide, training, website)?
 
