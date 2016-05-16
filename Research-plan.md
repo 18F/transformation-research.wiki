@@ -65,4 +65,6 @@ Excellent! Have a great day.
 
 ## Interview recruitment
 
-TBA
+We’re interested in defining what “digital transformation” means in government—for example, how do you set up digital-first culture or improve how the government serves the public through digital services?
+
+We're looking to speak with public servants who have been closely involved in successful or unsuccessful efforts to (1) move services online, (2) implement agile practices or human-centered design on government, or (3) set up a digital service team inside their agency.
