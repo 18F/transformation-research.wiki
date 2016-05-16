@@ -1,11 +1,9 @@
 ## Methods and timeline
 
-####For Sprint 1 (first two weeks):  
+### Sprint 1 (first two weeks):  
 
 1) Look up existing writing on the topic of digital transformation in government
 * Ask 18F colleagues to add relevant links [here](https://docs.google.com/spreadsheets/d/1VW0_D91K9CIxkFjdP98VROS4TtcFpscIKnyAPn41_mY/edit?pli=1#gid=0)
-
-
 
 2) One-on-one interviews with staff at different agencies
 * Ping 18F colleagues to add relevant contacts we should consider talking to [here](https://docs.google.com/spreadsheets/d/1z52k0w_UOFqv-xSQm_KFnU1Wszg8lCZTZY-MTmUdONQ/edit?pli=1#gid=0)
@@ -57,7 +55,7 @@ The interview should take about {45 minutes}. If you need a break or have questi
 * Do you have any advice for other people doing this kind of work?
 * What tools does your team use internally?
 * What kinds of documents or deliverables do you share along the way?
-* How did you share transformation stories with a wider audience?
+* Who do you talk to about this? Have you ever written or presented publicly about this? How did that go?
 
 ### Closing
 
