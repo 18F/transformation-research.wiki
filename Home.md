@@ -13,5 +13,3 @@ Our intended output of this research is one central, living repository of inform
 * [[Problem statement|Problem-statement]]
 * [[Working hypotheses|Working-hypotheses]]
 * [[Research plan|Research-plan]]
-
-## Current status
