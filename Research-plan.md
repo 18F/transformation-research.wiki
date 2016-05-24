@@ -10,12 +10,19 @@ Our research falls within four distinct areas:
 
 After six weeks of less than full time on this project, we have been synthesizing insights gathered from interviews and industry research. A few take aways:
 
-* Interviews: We've begun to start seeing that there running teams that are agile by default and open by default can't happen without having particular tools already in place. We've begun to narrow our interview focus to learn more about what these core dependencies are. We've also noticed that often the people that we speak with refer to others on their team but with different decision making roles. We'd like to begin to create clusters of interviews that will present several perspectives about a particular project.
+* **Interviews:** We've begun to start seeing that there running teams that are agile by default and open by default can't happen without having particular tools already in place. We've begun to narrow our interview focus to learn more about what these core dependencies are. We've also noticed that often the people that we speak with refer to others on their team but with different decision making roles. 
 
-* Industry research: through quick google searches, we find many [hero narratives] (https://en.wikipedia.org/wiki/Monomyth)in which an ingenious CEO takes a risk and saves a company. We also find many guides toward digital transformation written by consultancies that offer such services and we often find them too promotional for us to treat as authoritative. It's hard enough for us to understand where the trustworthy information lies while having dedicated time to search it out. We've developed a new sympathy for government staff trying to better understand what all of this stuff means. We're looking forward to reviewing selected case studies of major US companies that are successfully using digital to delivery their products. WE're looking forward to connecting what we learn with the lessons gathered during interviews.
+*Next:* We'd like to begin to create clusters of interviews that will present several perspectives about a particular project.
+
+* **Industry research:** through quick google searches, we find many [hero narratives] (https://en.wikipedia.org/wiki/Monomyth)in which an ingenious CEO takes a risk and saves a company. We also find many guides toward digital transformation written by consultancies that offer such services and we often find them too promotional for us to treat as authoritative. It's hard enough for us to understand where the trustworthy information lies while having dedicated time to search it out. We've developed a new sympathy for government staff trying to better understand what all of this stuff means. 
+
+*Next*: We're looking forward to reviewing selected case studies of major US companies that are successfully using digital to delivery their products. WE're looking forward to connecting what we learn with the lessons gathered during interviews.
  
-* Consultancy research:
-* Legal and policy research: We've learned that government staff struggle finding authority to justify change to their higher ups. We also have learned that governance documents play a role in defining how teams within government work, and can stand in the way of teams changing their practices. We're looking forward to learning more about these as well as other legal and political parameters that shape the ways that agencies are able to introduce change into their offices and sustain it for the years to follow. 
+* Consultancy research: Forthcoming. . . 
+
+* **Legal and policy research:** We've learned that government staff struggle finding authority to justify change to their higher ups. We also have learned that governance documents play a role in defining how teams within government work, and can stand in the way of teams changing their practices. 
+
+*Next:* We're looking forward to learning more about these as well as other legal and political parameters that shape the ways that agencies are able to introduce change into their offices and sustain it for the years to follow. 
 
 
 ### Sprint 1 (first two weeks):  
