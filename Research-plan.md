@@ -10,9 +10,9 @@ Our research falls within four distinct areas:
 
 After six weeks of less than full time on this project, we have been synthesizing insights gathered from interviews and industry research. A few take aways:
 
-**Interviews:** We've begun to start seeing that there running teams that are agile by default and open by default can't happen without having particular tools already in place. We've begun to narrow our interview focus to learn more about what these core dependencies are. We've also noticed that often the people that we speak with refer to others on their team but with different decision making roles. 
+**Interviews:** We're learning from folks we speak with - mostly government employees at the federal level - that running projects that are agile by default and open by default can't happen without having particular tools already in place. We've begun to narrow our interview focus to learn more about what these core dependencies are. 
 
-* *Next:* We'd like to begin to create clusters of interviews that will present several perspectives about a particular project.
+* *Next:* We'd like to create clusters of interviews that will present several perspectives about a particular project. We'd also like to diversify our conversations: so far we've spoken with a number of folks working within the federal government. We've begun recruiting interviewees at state and local levels. We recently sent out a recruitment message to all 18F staff asking for suggestions and have received any leads that we'd like to follow up on.
 
 **Industry research:** through quick google searches, we find many [hero narratives] (https://en.wikipedia.org/wiki/Monomyth)in which an ingenious CEO takes a risk and saves a company. We also find many guides toward digital transformation written by consultancies that offer such services and we often find them too promotional for us to treat as authoritative. It's hard enough for us to understand where the trustworthy information lies while having dedicated time to search it out. We've developed a new sympathy for government staff trying to better understand what all of this stuff means. 
 
