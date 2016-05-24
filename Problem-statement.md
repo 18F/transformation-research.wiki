@@ -1,3 +1,9 @@
+## Problem Statement from May 2016
+
+Making change within bureaucratic systems such as government is very hard work. Partly, because there are many stakeholders whose buy-in is necessary to move forward. Without clear discussions of what successful change looks like and how it fits in with government objectives, it’s hard for those in government to feel confident about how adopting uncomfortable and new practices will serve existing needs.
+
+While colleagues of ours have developed valuable resources intended to help those in government make informed choices about the web-based services that they deliver, it still is difficult for government decision makers seeking to better understand where digital transformation will lead them in the end. Digital transformation in government is new, and the majority of the documentation that we find focuses on offering concrete tips rather than what end goal one might expect to reach.
+
 ## Problem statement from April 2016 ([source](https://github.com/18F/staffing-and-resources/issues/135))
 
 There has been no meaningful way to share information between all of the different agencies and governments currently undertaking digital transformation work, despite that fact that numerous governments and governmental institutions across the country are currently engaged in attempts to shift towards digital. 
