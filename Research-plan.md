@@ -18,11 +18,11 @@ After six weeks of less than full time on this project, we have been synthesizin
 
 * *Next*: We're looking forward to reviewing selected case studies of major US companies that are successfully using digital to delivery their products. WE're looking forward to connecting what we learn with the lessons gathered during interviews.
  
-Consultancy research: Forthcoming. . . 
-
 **Legal and policy research:** We've learned that government staff struggle finding authority to justify change to their higher ups. We also have learned that governance documents play a role in defining how teams within government work, and can stand in the way of teams changing their practices. 
 
 * *Next:* We're looking forward to learning more about these as well as other legal and political parameters that shape the ways that agencies are able to introduce change into their offices and sustain it for the years to follow. 
+
+**Consultancy research:** Forthcoming. . . 
 
 
 ### Sprint 1 (first two weeks):  
@@ -37,4 +37,3 @@ _Methods for future sprints TBA based on findings of Sprint 1_
 
 
 ## Interview recruitment
-
