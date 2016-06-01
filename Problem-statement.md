@@ -1,4 +1,4 @@
-## Problem Statement from May 2016
+## Problem statement from May 2016
 
 Making change within bureaucratic systems such as government is very hard work. Partly, because there are many stakeholders whose buy-in is necessary to move forward. Without clear discussions of what successful change looks like and how it fits in with government objectives, it’s hard for those in government to feel confident about how adopting uncomfortable and new practices will serve existing needs.
 
