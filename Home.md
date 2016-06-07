@@ -24,7 +24,7 @@ Our hope is to equip decision-makers in government with concrete understanding o
 
 ## Team
 
-* Alex Pandel
-* Cyd Harrell
-* Nikki Zeichner
-* Nicole Fenton
+* Alex Pandel, engagement lead  
+* Cyd Harrell, research lead  
+* Nikki Zeichner, industry and policy researcher
+* Nicole Fenton, content designer and researcher
